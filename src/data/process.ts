@@ -1,7 +1,9 @@
 // Der Weg vom ersten Gespräch bis zum montierten Möbel — vier Schritte.
 // Identisch zu <WerkstattZuIhnen> (City-Pages), hier nur ohne Stadt-Bezug
 // für Home- und Service-Seiten.
-export const PROCESS_STEPS = [
+export type ProcessStep = { n: string; title: string; body: string };
+
+export const PROCESS_STEPS: ProcessStep[] = [
   {
     n: "01",
     title: "Erstgespräch & Aufmaß",

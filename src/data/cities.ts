@@ -4,6 +4,10 @@ export type City = {
   state: string;
   population?: number;
   distanceKm?: number;
+  /** Optional — überschreibt den generischen Title der City-Page. */
+  seoTitle?: string;
+  /** Optional — überschreibt die generische Meta-Description der City-Page. */
+  seoDescription?: string;
 };
 
 export const CITIES: City[] = [
@@ -13,21 +17,77 @@ export const CITIES: City[] = [
   { slug: "schreinerei-darmstadt", name: "Darmstadt", state: "Hessen", population: 159878, distanceKm: 50 },
   { slug: "schreinerei-maxdorf", name: "Maxdorf", state: "Rheinland-Pfalz", population: 7300, distanceKm: 12 },
   { slug: "schreinerei-hassmersheim", name: "Haßmersheim", state: "Baden-Württemberg", population: 5200, distanceKm: 55 },
-  { slug: "schreinerei-worms", name: "Worms", state: "Rheinland-Pfalz", population: 83330, distanceKm: 25 },
+  {
+    slug: "schreinerei-worms",
+    name: "Worms",
+    state: "Rheinland-Pfalz",
+    population: 83330,
+    distanceKm: 25,
+    // Eigener Snippet: Die Seite zog fast nur „möbelhaus worms" (GSC Okt. 2026).
+    seoTitle: "Schreinerei Worms – Möbel nach Maß vom Meister | Alignum",
+    seoDescription:
+      "Schreinerei & Tischler für Worms: Möbel nach Maß statt Ware von der Stange – aus unserer Werkstatt in Edingen-Neckarhausen, mit Aufmaß und Montage in Worms.",
+  },
   { slug: "schreinerei-speyer", name: "Speyer", state: "Rheinland-Pfalz", population: 51277, distanceKm: 20 },
-  { slug: "schreinerei-frankenthal", name: "Frankenthal", state: "Rheinland-Pfalz", population: 49001, distanceKm: 14 },
-  { slug: "schreinerei-weinheim", name: "Weinheim", state: "Baden-Württemberg", population: 45794, distanceKm: 18 },
+  {
+    slug: "schreinerei-frankenthal",
+    name: "Frankenthal",
+    state: "Rheinland-Pfalz",
+    population: 49001,
+    distanceKm: 14,
+    seoTitle: "Schreinerei Frankenthal – Maßmöbel mit Montage | Alignum",
+    seoDescription:
+      "Möbel nach Maß für Frankenthal: persönlich geplant vom Schreinermeister, gefertigt in unserer Werkstatt in Edingen-Neckarhausen, montiert von unserem Team.",
+  },
+  {
+    slug: "schreinerei-weinheim",
+    name: "Weinheim",
+    state: "Baden-Württemberg",
+    population: 45794,
+    distanceKm: 18,
+    // Eigener Snippet: dasselbe Möbelhaus-Muster wie Worms.
+    seoTitle: "Schreinerei Weinheim – Möbel nach Maß vom Meister | Alignum",
+    seoDescription:
+      "Schreinerei & Tischler für Weinheim: Möbel nach Maß statt Ware von der Stange – aus unserer Werkstatt in Edingen-Neckarhausen, mit Aufmaß und Montage in Weinheim.",
+  },
   { slug: "schreinerei-bensheim", name: "Bensheim", state: "Hessen", population: 41250, distanceKm: 30 },
   { slug: "schreinerei-viernheim", name: "Viernheim", state: "Hessen", population: 35135, distanceKm: 5 },
   { slug: "schreinerei-bruchsal", name: "Bruchsal", state: "Baden-Württemberg", population: 45653, distanceKm: 38 },
   { slug: "schreinerei-schwetzingen", name: "Schwetzingen", state: "Baden-Württemberg", population: 22312, distanceKm: 12 },
   { slug: "schreinerei-leimen", name: "Leimen", state: "Baden-Württemberg", population: 27026, distanceKm: 26 },
   { slug: "schreinerei-hockenheim", name: "Hockenheim", state: "Baden-Württemberg", population: 21902, distanceKm: 22 },
-  { slug: "schreinerei-wiesloch", name: "Wiesloch", state: "Baden-Württemberg", population: 26841, distanceKm: 30 },
+  {
+    slug: "schreinerei-wiesloch",
+    name: "Wiesloch",
+    state: "Baden-Württemberg",
+    population: 26841,
+    distanceKm: 30,
+    seoTitle: "Schreinerei Wiesloch – Maßmöbel vom Tischlermeister | Alignum",
+    seoDescription:
+      "Einbauschrank, Küche oder Treppe für Wiesloch: persönlich geplant vom Tischlermeister, in unserer Werkstatt gebaut und bei Ihnen montiert.",
+  },
   { slug: "schreinerei-sinsheim", name: "Sinsheim", state: "Baden-Württemberg", population: 35606, distanceKm: 45 },
-  { slug: "schreinerei-bad-duerkheim", name: "Bad Dürkheim", state: "Rheinland-Pfalz", population: 19140, distanceKm: 26 },
+  {
+    slug: "schreinerei-bad-duerkheim",
+    name: "Bad Dürkheim",
+    state: "Rheinland-Pfalz",
+    population: 19140,
+    distanceKm: 26,
+    seoTitle: "Schreinerei Bad Dürkheim – 5,0 Sterne bei Google | Alignum",
+    seoDescription:
+      "Möbel nach Maß für Bad Dürkheim: über 30 Jahre Handwerk und 5,0 Sterne bei Google. Geplant vom Schreinermeister, gefertigt in unserer Werkstatt.",
+  },
   { slug: "schreinerei-neustadt", name: "Neustadt", state: "Rheinland-Pfalz", population: 53353, distanceKm: 32 },
-  { slug: "schreinerei-landau-in-der-pfalz", name: "Landau in der Pfalz", state: "Rheinland-Pfalz", population: 47172, distanceKm: 50 },
+  {
+    slug: "schreinerei-landau-in-der-pfalz",
+    name: "Landau in der Pfalz",
+    state: "Rheinland-Pfalz",
+    population: 47172,
+    distanceKm: 50,
+    seoTitle: "Schreinerei Landau – Holzmöbel vom Schreinermeister | Alignum",
+    seoDescription:
+      "Individuelle Holzmöbel für Landau in der Pfalz: persönlich geplant vom Schreinermeister, in unserer Werkstatt gefertigt und von unserem eigenen Team montiert.",
+  },
   { slug: "schreinerei-germersheim", name: "Germersheim", state: "Rheinland-Pfalz", population: 21077, distanceKm: 32 },
   { slug: "schreinerei-walldorf", name: "Walldorf", state: "Baden-Württemberg", population: 15485, distanceKm: 28 },
   { slug: "schreinerei-sankt-leon-rot", name: "Sankt Leon-Rot", state: "Baden-Württemberg", population: 13743, distanceKm: 28 },
@@ -44,7 +104,16 @@ export const CITIES: City[] = [
   { slug: "schreinerei-bruehl", name: "Brühl", state: "Baden-Württemberg", population: 14545, distanceKm: 9 },
   { slug: "schreinerei-sandhausen", name: "Sandhausen", state: "Baden-Württemberg", population: 14962, distanceKm: 22 },
   { slug: "schreinerei-nussloch", name: "Nußloch", state: "Baden-Württemberg", population: 11041, distanceKm: 25 },
-  { slug: "schreinerei-neckargemuend", name: "Neckargemünd", state: "Baden-Württemberg", population: 13571, distanceKm: 30 },
+  {
+    slug: "schreinerei-neckargemuend",
+    name: "Neckargemünd",
+    state: "Baden-Württemberg",
+    population: 13571,
+    distanceKm: 30,
+    seoTitle: "Schreinerei Neckargemünd – Möbel genau nach Maß | Alignum",
+    seoDescription:
+      "Möbel, die in jede Nische passen: Für Neckargemünd nehmen wir bei Ihnen Maß, fertigen in Edingen-Neckarhausen und montieren persönlich vor Ort.",
+  },
   { slug: "schreinerei-mutterstadt", name: "Mutterstadt", state: "Rheinland-Pfalz", population: 13458, distanceKm: 11 },
   { slug: "schreinerei-limburgerhof", name: "Limburgerhof", state: "Rheinland-Pfalz", population: 12252, distanceKm: 9 },
   { slug: "schreinerei-schifferstadt", name: "Schifferstadt", state: "Rheinland-Pfalz", population: 20614, distanceKm: 14 },
@@ -53,7 +122,16 @@ export const CITIES: City[] = [
   { slug: "schreinerei-hassloch", name: "Haßloch", state: "Rheinland-Pfalz", population: 20567, distanceKm: 21 },
   { slug: "schreinerei-eisenberg", name: "Eisenberg", state: "Rheinland-Pfalz", population: 9612, distanceKm: 32 },
   { slug: "schreinerei-gruenstadt", name: "Grünstadt", state: "Rheinland-Pfalz", population: 13589, distanceKm: 28 },
-  { slug: "schreinerei-kirchheimbolanden", name: "Kirchheimbolanden", state: "Rheinland-Pfalz", population: 8038, distanceKm: 50 },
+  {
+    slug: "schreinerei-kirchheimbolanden",
+    name: "Kirchheimbolanden",
+    state: "Rheinland-Pfalz",
+    population: 8038,
+    distanceKm: 50,
+    seoTitle: "Schreinerei Kirchheimbolanden – Holzmöbel nach Maß | Alignum",
+    seoDescription:
+      "Individuelle Holzmöbel für Kirchheimbolanden: persönlich geplant vom Schreinermeister, in unserer Werkstatt in Edingen-Neckarhausen gefertigt und bei Ihnen montiert.",
+  },
   { slug: "schreinerei-herxheim-am-berg", name: "Herxheim am Berg", state: "Rheinland-Pfalz", population: 733, distanceKm: 30 },
   { slug: "schreinerei-osthofen", name: "Osthofen", state: "Rheinland-Pfalz", population: 9192, distanceKm: 20 },
   { slug: "schreinerei-philippsburg", name: "Philippsburg", state: "Baden-Württemberg", population: 13058, distanceKm: 30 },
@@ -71,7 +149,16 @@ export const CITIES: City[] = [
   { slug: "schreinerei-lampertheim", name: "Lampertheim", state: "Hessen", population: 32870, distanceKm: 14 },
   { slug: "schreinerei-biblis", name: "Biblis", state: "Hessen", population: 9123, distanceKm: 22 },
   { slug: "schreinerei-lorsch", name: "Lorsch", state: "Hessen", population: 13775, distanceKm: 22 },
-  { slug: "schreinerei-heppenheim-an-der-bergstrasse", name: "Heppenheim an der Bergstraße", state: "Hessen", population: 26277, distanceKm: 26 },
+  {
+    slug: "schreinerei-heppenheim-an-der-bergstrasse",
+    name: "Heppenheim an der Bergstraße",
+    state: "Hessen",
+    population: 26277,
+    distanceKm: 26,
+    seoTitle: "Schreinerei Heppenheim – Individuelle Holzmöbel | Alignum",
+    seoDescription:
+      "Möbel nach Maß für Heppenheim an der Bergstraße: persönlich geplant, in unserer Werkstatt gebaut und von unserem eigenen Team bei Ihnen montiert.",
+  },
   { slug: "schreinerei-birkenau", name: "Birkenau", state: "Hessen", population: 10393, distanceKm: 22 },
   { slug: "schreinerei-rimbach", name: "Rimbach", state: "Hessen", population: 8601, distanceKm: 28 },
   { slug: "schreinerei-moerlenbach", name: "Mörlenbach", state: "Hessen", population: 9930, distanceKm: 28 },
@@ -93,6 +180,7 @@ export const CITIES: City[] = [
   { slug: "schreinerei-buettelborn", name: "Büttelborn", state: "Hessen", population: 14395, distanceKm: 50 },
   { slug: "schreinerei-gross-gerau", name: "Groß-Gerau", state: "Hessen", population: 25729, distanceKm: 45 },
   { slug: "schreinerei-bellheim", name: "Bellheim", state: "Rheinland-Pfalz", population: 9054, distanceKm: 35 },
+  { slug: "schreinerei-lingenfeld", name: "Lingenfeld", state: "Rheinland-Pfalz", distanceKm: 32 },
   { slug: "schreinerei-alzey", name: "Alzey", state: "Rheinland-Pfalz", population: 19222, distanceKm: 50 },
   { slug: "schreinerei-gartenstadt", name: "Gartenstadt", state: "Baden-Württemberg", population: 12000, distanceKm: 5 },
 ].filter((c, i, a) => a.findIndex((x) => x.slug === c.slug) === i);

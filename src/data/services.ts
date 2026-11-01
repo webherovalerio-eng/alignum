@@ -1,3 +1,5 @@
+import type { ProcessStep } from "./process";
+
 export type Service = {
   slug: string;
   name: string;
@@ -11,6 +13,19 @@ export type Service = {
   /** Optional override — wenn gesetzt, wird dieses Bild als Hero-/Card-Cover
    *  verwendet statt PHOTOS[imageCategory][0]. */
   cover?: string;
+  /** Optional — überschreibt den generischen Title der Service-Page. */
+  seoTitle?: string;
+  /** Optional — überschreibt die generische Meta-Description der Service-Page. */
+  seoDescription?: string;
+  /** Optional — H1 der Service-Page, falls sie vom Service-Namen abweichen soll. */
+  h1?: string;
+  /** Optional — eigener Ablauf statt der allgemeinen PROCESS_STEPS. */
+  process?: {
+    eyebrow: string;
+    /** Ende der Überschrift „Vier Schritte vom ersten Strich …" */
+    headingEnd: string;
+    steps: ProcessStep[];
+  };
 };
 
 export const SERVICE_HUB = "schreinerei-in-meiner-naehe";
@@ -23,7 +38,7 @@ export const SERVICES: Service[] = [
     intro:
       "Maßgefertigte Küchen aus heimischer Schreinerei – jede Linie, jeder Griff, jede Holzmaserung exakt auf Ihren Raum und Ihren Alltag abgestimmt.",
     description:
-      "Eine Küche ist mehr als ein Raum – sie ist der Mittelpunkt Ihres Zuhauses. Als erfahrene Schreinerei in Mannheim fertigen wir Ihre Küche aus Massivholz oder feinsten Furnieren millimetergenau nach Ihren Wünschen. Wir denken Funktion, Material und Ästhetik zusammen: vom intelligenten Stauraum über die ergonomisch perfekte Arbeitshöhe bis zur Holzart, die Ihren persönlichen Charakter widerspiegelt.",
+      "Eine Küche ist mehr als ein Raum – sie ist der Mittelpunkt Ihres Zuhauses. Wer eine Küche kaufen möchte, die wirklich zu Raum und Alltag passt, ist beim Schreiner richtig: Als erfahrene Schreinerei für Mannheim und die Region fertigen wir Ihre Küche nach Maß in unserer Werkstatt in Edingen-Neckarhausen, aus Massivholz oder feinsten Furnieren, und montieren sie bei Ihnen vor Ort. Wir denken Funktion, Material und Ästhetik zusammen: vom intelligenten Stauraum über die ergonomisch perfekte Arbeitshöhe bis zur Holzart, die Ihren persönlichen Charakter widerspiegelt.",
     features: [
       "Komplette Küchenplanung – vom ersten Skizzenstrich bis zur Montage",
       "Massivholz, Furnier oder Mischbauweise mit edler Oberfläche",
@@ -34,6 +49,40 @@ export const SERVICES: Service[] = [
     hubPath: SERVICE_HUB,
     keywords: ["Küchenbauer Mannheim", "Massivholzküche", "Schreinerküche", "Küche nach Maß"],
     cover: "/images/services/kuechen/kuechen-ref.jpg",
+    seoTitle: "Küche nach Maß vom Schreiner – Mannheim & Region | Alignum",
+    seoDescription:
+      "Küche kaufen in Mannheim? Ihre Küche nach Maß vom Schreiner: persönlich geplant, in unserer Werkstatt in Edingen-Neckarhausen gebaut und bei Ihnen montiert.",
+    h1: "Küche nach Maß vom Schreiner",
+    process: {
+      eyebrow: "So entsteht Ihre Küche",
+      headingEnd: "zur fertigen Küche.",
+      steps: [
+        {
+          n: "01",
+          title: "Beratung & Aufmaß bei Ihnen",
+          body:
+            "Wir kommen kostenlos zu Ihnen, hören zu und vermessen den Raum bis auf den Millimeter – auch Nischen, Dachschrägen und Erker. Dabei klären wir, wie Sie kochen, was verstaut werden soll und welches Holz zu Ihnen passt.",
+        },
+        {
+          n: "02",
+          title: "Planung & Skizze",
+          body:
+            "Aus Ihren Wünschen entsteht erst eine Handskizze, auf Wunsch ein präziser CAD-Plan mit Renderings: Stauraum, Arbeitshöhe, Geräte, Oberflächen. Erst wenn alles passt, geht es in die Fertigung.",
+        },
+        {
+          n: "03",
+          title: "Fertigung in unserer Werkstatt",
+          body:
+            "Ihre Küche wird in unserer Werkstatt in Edingen-Neckarhausen gebaut. Die Korpusse fertigen wir so, dass jedes Gerät passgenau eingelassen wird.",
+        },
+        {
+          n: "04",
+          title: "Lieferung & Montage",
+          body:
+            "Unser eigenes Montage-Team liefert die Küche, baut sie bei Ihnen auf, justiert jede Front und hinterlässt alles sauber. Die Übergabe machen wir persönlich mit Ihnen.",
+        },
+      ],
+    },
   },
   {
     slug: "badmoebel",

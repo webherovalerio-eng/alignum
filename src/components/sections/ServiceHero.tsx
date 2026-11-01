@@ -38,7 +38,7 @@ export function ServiceHero({ service, photo }: { service: Service; photo?: stri
         </Badge>
 
         <h1 className="font-display text-[clamp(2.25rem,6vw,5.5rem)] leading-[0.95] tracking-tight max-w-[14ch] text-shadow-hero">
-          <MaskWords text={service.name} />
+          <MaskWords text={service.h1 ?? service.name} />
         </h1>
 
         <motion.p

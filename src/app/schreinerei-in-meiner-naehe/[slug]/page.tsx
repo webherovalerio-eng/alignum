@@ -30,8 +30,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const photoCat = s.imageCategory;
   const cover = s.cover ?? PHOTOS[photoCat]?.[0];
   return buildMetadata({
-    title: `${s.name} aus Mannheim – ${s.short}`,
-    description: `${s.intro} Ihr ${s.name}-Spezialist von Alignum aus Mannheim – Massivholz, Maßanfertigung, 30+ Jahre Erfahrung.`,
+    title: s.seoTitle ?? `${s.name} aus Mannheim – ${s.short}`,
+    description:
+      s.seoDescription ??
+      `${s.intro} Ihr ${s.name}-Spezialist von Alignum aus Mannheim – Massivholz, Maßanfertigung, 30+ Jahre Erfahrung.`,
     path: `/${SERVICE_HUB}/${s.slug}/`,
     image: cover,
   });
@@ -72,7 +74,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       <ServiceContent service={service} photos={photos} />
       {service.slug === "shoji" && <ShojiReveal />}
       <ProjectsByService service={service} />
-      <Process />
+      <Process {...service.process} />
       <Materials />
       <Reviews />
       <GmbGallery limit={9} />

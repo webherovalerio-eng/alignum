@@ -19,6 +19,7 @@ export const GENERAL_FAQS = [
 
 export const SERVICE_FAQS: Record<string, { q: string; a: string }[]> = {
   "kuechenbau-in-der-naehe": [
+    { q: "Warum eine Küche beim Schreiner kaufen statt im Küchenstudio?", a: "Weil Ihre Küche dann nicht aus festen Rastermaßen zusammengestellt, sondern für Ihren Raum gebaut wird. Sie sprechen vom ersten Aufmaß bis zur Montage mit dem Betrieb, der die Küche auch fertigt – und bekommen Material, Stauraum und Arbeitshöhe genau so, wie Sie sie brauchen." },
     { q: "Was kostet eine Schreinerküche?", a: "Das hängt ganz von Größe, Materialwahl und Ausstattung ab – eine kompakte Küchenzeile liegt in einer völlig anderen Größenordnung als eine große Wohnküche mit Insel. Sie erhalten einen verbindlichen Festpreis nach dem Aufmaßtermin, transparent und ohne versteckte Kosten." },
     { q: "Welche Hersteller verbaut Alignum bei Geräten?", a: "Wir bauen vorzugsweise Geräte von Miele, Gaggenau, Bora und V-ZUG ein. Auf Wunsch auch andere Marken – die Korpusse fertigen wir so, dass jedes Gerät passgenau eingelassen wird." },
     { q: "Können Sie eine bestehende Küche um­bauen?", a: "Ja. Häufig wird ein Schreinerei-Frontentausch oder eine erweiterte Inselbau-Lösung gewünscht. Das spart Kosten und kombiniert vorhandene Geräte mit neuer Optik." },

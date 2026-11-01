@@ -964,9 +964,9 @@ export const PROJECTS: Project[] = [
     service: "regale-und-raumtrenner",
     material: "laerche",
     title: "Balkon-Sichtschutz aus Lärche — Projekt Mannheim",
-    metaTitle: "Balkon-Sichtschutz aus Lärche nach Maß | Mannheim",
+    metaTitle: "Balkon-Sichtschutz aus Lärche nach Maß – Projekt | Alignum",
     metaDescription:
-      "Vertikaler Lamellen-Sichtschutz aus Lärche für Balkon und Terrasse, wetterfest und lichtdurchlässig — von Alignum für einen Kunden in Mannheim.",
+      "Blickdicht und trotzdem hell: Lamellen-Sichtschutz aus Lärche für einen Balkon in Mannheim, wetterfest und nach Maß gebaut. Sehen Sie das fertige Projekt.",
     summary:
       "Vertikaler Lamellen-Sichtschutz aus Lärche für Balkon und Terrasse – wetterfest, blickdicht und doch licht- und luftdurchlässig. Gefertigt für einen Kunden in Mannheim.",
     body: [

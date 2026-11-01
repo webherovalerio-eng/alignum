@@ -3,9 +3,17 @@
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import { Reveal } from "@/components/ui/Reveal";
-import { PROCESS_STEPS } from "@/data/process";
+import { PROCESS_STEPS, type ProcessStep } from "@/data/process";
 
-export function Process() {
+export function Process({
+  eyebrow = "Wie wir arbeiten",
+  headingEnd = "zum fertigen Möbel.",
+  steps = PROCESS_STEPS,
+}: {
+  eyebrow?: string;
+  headingEnd?: string;
+  steps?: ProcessStep[];
+}) {
   const ref = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({
     target: ref,
@@ -18,11 +26,11 @@ export function Process() {
       <div className="container-prose">
         <Reveal className="max-w-3xl mb-20">
           <p className="text-sm tracking-widest uppercase text-primary font-medium mb-4">
-            Wie wir arbeiten
+            {eyebrow}
           </p>
           <h2 className="font-display text-[clamp(2.25rem,5vw,4rem)] leading-[1.05] tracking-tight">
             Vier Schritte vom <br />
-            <span className="italic text-muted-foreground">ersten Strich</span> zum fertigen Möbel.
+            <span className="italic text-muted-foreground">ersten Strich</span> {headingEnd}
           </h2>
         </Reveal>
 
@@ -38,7 +46,7 @@ export function Process() {
             className="hidden md:block absolute left-1/2 top-0 -translate-x-1/2 w-px bg-gradient-to-b from-primary via-primary to-primary/30"
           />
 
-          {PROCESS_STEPS.map((step, i) => {
+          {steps.map((step, i) => {
             const right = i % 2 === 1;
             return (
               <motion.div
