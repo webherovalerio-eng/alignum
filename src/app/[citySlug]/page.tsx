@@ -58,7 +58,7 @@ export async function generateMetadata({ params }: { params: Promise<{ citySlug:
     title: city.seoTitle ?? `Schreinerei ${city.name} & Tischler – Möbel nach Maß | Alignum`,
     description:
       city.seoDescription ??
-      `Schreinerei & Tischler für ${city.name}: Aus unserer Werkstatt in ${SITE.address.city} fertigen, liefern und montieren wir Möbel nach Maß – Küchen, Einbauschränke, Büromöbel, Badmöbel, Treppen, Türen und Betten. Aufmaß und Montage in ${city.name} inklusive.`,
+      `Schreinerei & Tischler für ${city.name}: individuelle Holzmöbel vom Schreinermeister – Küchen, Einbauschränke, Büromöbel, Badmöbel, Treppen, Türen und Betten, gefertigt in unserer Werkstatt in ${SITE.address.city}.`,
     path: `/${city.slug}/`,
   });
 }

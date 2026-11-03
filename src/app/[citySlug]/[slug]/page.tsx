@@ -40,7 +40,7 @@ export async function generateMetadata({
     if (city) {
       return buildMetadata({
         title: `${combo.h1} ${city.name} – ${combo.metaTagline} | Alignum`,
-        description: `${combo.h1} für ${city.name}: ${combo.lead.replace(/\{city\}/g, city.name)} Aus unserer Werkstatt in ${SITE.address.city} – Aufmaß, Lieferung und Montage in ${city.name} inklusive.`,
+        description: `${combo.h1} für ${city.name}: ${combo.lead.replace(/\{city\}/g, city.name)} Individuell gefertigt vom Schreinermeister in unserer Werkstatt in ${SITE.address.city}.`,
         path: cityServicePath(city.slug, combo.slug),
       });
     }

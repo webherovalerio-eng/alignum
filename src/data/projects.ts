@@ -180,7 +180,7 @@ export const PROJECTS: Project[] = [
     title: "Shoji-Schiebetüren aus Ahorn — Projekt Darmstadt",
     metaTitle: "Shoji Schiebetüren aus Ahorn | Projekt in Darmstadt",
     metaDescription:
-      "Vierflügelige, raumhohe Shoji-Schiebewand aus Ahorn mit transluzenter Bespannung — von Alignum gefertigt für einen Kunden in Darmstadt. Montage inklusive.",
+      "Vierflügelige, raumhohe Shoji-Schiebewand aus Ahorn mit transluzenter Bespannung — von Alignum gefertigt für einen Kunden in Darmstadt.",
     summary:
       "Vierflügelige, raumhohe Shoji-Schiebewand aus hellem Ahorn mit transluzenter Bespannung — gefertigt für einen Flur in Darmstadt.",
     body: [
