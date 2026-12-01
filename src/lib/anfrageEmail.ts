@@ -211,17 +211,21 @@ export function buildAnfrageEmails(
     ["Zeitrahmen", pick(data.timeline, TIMELINES)],
   ];
 
+  // Zeitlich begrenzter Umzugs-Hinweis (wie NoticeBar), ab 16.01.2027 automatisch weg.
+  const showMoveNotice = Date.now() < new Date("2027-01-16T00:00:00+01:00").getTime();
+  const moveNotice = `Alignum wächst: Vom 15.12. bis 15.01. ziehen wir in eine größere Halle, gleiche Adresse, mehr Platz für kreative Ideen. In dieser Zeit kann unsere Antwort etwas länger dauern. Wenn es eilt, sprechen Sie gern auf den AB unter ${PHONE_DISPLAY}, wir rufen zurück.`;
+
   const confirm = {
     subject: "Ihre Anfrage bei Alignum",
     html: shell({
       preheader: "Ihre Anfrage bei Alignum ist eingegangen – wir melden uns persönlich bei Ihnen.",
       kicker: "Ihre Anfrage",
       heading: "Vielen Dank für Ihre Anfrage.",
-      intro: "Wir haben Ihre Anfrage erhalten und melden uns persönlich bei Ihnen. Hier Ihre Angaben noch einmal im Überblick:",
+      intro: `Wir haben Ihre Anfrage erhalten und melden uns persönlich bei Ihnen.${showMoveNotice ? `<br><br>${esc(moveNotice).replace("Alignum wächst:", "<strong>Alignum wächst:</strong>")}<br><br>` : " "}Hier Ihre Angaben noch einmal im Überblick:`,
       rowsHtml: rowsToHtml(confirmRows),
       footerHtml: confirmFooter(),
     }),
-    text: `Guten Tag,\n\nvielen Dank für Ihre Anfrage bei Alignum. Wir haben Ihre Angaben erhalten und melden uns persönlich bei Ihnen.\n\nHerzliche Grüße\nIhr Alignum-Team\n${PHONE_DISPLAY} · ${EMAIL}`,
+    text: `Guten Tag,\n\nvielen Dank für Ihre Anfrage bei Alignum. Wir haben Ihre Angaben erhalten und melden uns persönlich bei Ihnen.\n\n${showMoveNotice ? `${moveNotice}\n\n` : ""}Herzliche Grüße\nIhr Alignum-Team\n${PHONE_DISPLAY} · ${EMAIL}`,
   };
 
   return { notify, confirm };

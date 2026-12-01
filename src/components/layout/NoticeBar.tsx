@@ -65,7 +65,7 @@ export function NoticeBar() {
         </p>
         <p className="flex-1 hidden sm:block">
           <strong className="font-semibold text-primary">Alignum wächst:</strong> Wir ziehen in
-          eine größere Halle, gleiche Adresse, mehr Platz für Ihre Möbel. Während des Umzugs vom
+          eine größere Halle, gleiche Adresse, mehr Platz für kreative Ideen. Während des Umzugs vom
           15.12. bis 15.01. antworten wir etwas später. Sprechen Sie gern auf den AB unter{" "}
           <a href={`tel:${SITE.phone.replace(/\s/g, "")}`} className="underline underline-offset-2 whitespace-nowrap">
             {SITE.phoneDisplay}
