@@ -56,21 +56,21 @@ export function NoticeBar() {
       <div className="container-prose flex items-start sm:items-center gap-3 py-2 text-[13px] leading-snug">
         <span aria-hidden className="mt-1.5 sm:mt-0 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
         <p className="flex-1 sm:hidden">
-          <strong className="font-semibold text-primary">Umzug 15.12.–15.01.:</strong> Antworten
-          dauern etwas länger. Bitte auf den{" "}
+          <strong className="font-semibold text-primary">Alignum wächst:</strong> Wir ziehen in
+          eine größere Halle. Bis 15.01. antworten wir etwas später, gern auf den{" "}
           <a href={`tel:${SITE.phone.replace(/\s/g, "")}`} className="underline underline-offset-2">
             AB
           </a>{" "}
           sprechen.
         </p>
         <p className="flex-1 hidden sm:block">
-          <strong className="font-semibold text-primary">Wir ziehen in eine größere Halle</strong>{" "}
-          (gleiche Adresse). Vom 15.12. bis 15.01. dauern Antworten etwas länger – bitte gern auf
-          den AB unter{" "}
+          <strong className="font-semibold text-primary">Alignum wächst:</strong> Wir ziehen in
+          eine größere Halle, gleiche Adresse, mehr Platz für Ihre Möbel. Während des Umzugs vom
+          15.12. bis 15.01. antworten wir etwas später. Sprechen Sie gern auf den AB unter{" "}
           <a href={`tel:${SITE.phone.replace(/\s/g, "")}`} className="underline underline-offset-2 whitespace-nowrap">
             {SITE.phoneDisplay}
-          </a>{" "}
-          sprechen, wir rufen zurück.
+          </a>
+          , wir rufen zurück.
         </p>
         <button
           type="button"
