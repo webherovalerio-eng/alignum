@@ -5,6 +5,7 @@ import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, ChevronDown } from "lucide-react";
 import { Logo } from "./Logo";
+import { NoticeBar } from "./NoticeBar";
 import { ThemeToggle } from "@/components/ui/ThemeToggle";
 import { LinkButton } from "@/components/ui/Button";
 import { SERVICES, SERVICE_HUB } from "@/data/services";
@@ -58,11 +59,12 @@ export function Header() {
         className={cn(
           "fixed top-0 inset-x-0 z-50 transition-[backdrop-filter,background-color,padding,border-color] duration-500",
           scrolled
-            ? "py-2 backdrop-blur-xl bg-background/85 border-b border-border"
-            : "py-4 backdrop-blur-md bg-background/10 border-b border-transparent",
+            ? "backdrop-blur-xl bg-background/85 border-b border-border"
+            : "backdrop-blur-md bg-background/10 border-b border-transparent",
         )}
       >
-        <div className="container-prose flex items-center justify-between gap-4">
+        <NoticeBar />
+        <div className={cn("container-prose flex items-center justify-between gap-4 transition-[padding] duration-500", scrolled ? "py-2" : "py-4")}>
           <Logo onDark={!scrolled} />
 
           <nav className="hidden lg:flex items-center gap-1">

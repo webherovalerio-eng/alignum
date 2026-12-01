@@ -83,7 +83,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <HideOnStudio>
               <Header />
             </HideOnStudio>
-            <main className="relative">{children}</main>
+            <main className="relative pt-[var(--notice-h,0px)]">{children}</main>
             <HideOnStudio>
               <Footer />
             </HideOnStudio>
